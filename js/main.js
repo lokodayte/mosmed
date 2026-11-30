@@ -191,6 +191,70 @@
     });
   }
 
+  // ── Photo lightbox ───────────────────────────────────────────────────────────
+  // Buttons with data-lightbox="<group>" data-full="<image>" data-caption="<i18n key>"
+  // open #lightbox (a <dialog>). Esc closes (native), ←/→ step through the group.
+  // The caption carries data-i18n, so applyLang() keeps it in the current language.
+
+  function initLightbox() {
+    const dlg = document.getElementById("lightbox");
+    if (!dlg || typeof dlg.showModal !== "function") return;
+    const img = dlg.querySelector(".lightbox-img");
+    const cap = dlg.querySelector(".lightbox-caption");
+    const prev = dlg.querySelector(".lightbox-prev");
+    const next = dlg.querySelector(".lightbox-next");
+    let items = [];
+    let idx = 0;
+    let opener = null;
+
+    function t(key) {
+      const entry = translations[key];
+      return entry ? entry[currentLang] || entry.en || "" : "";
+    }
+
+    function show(i) {
+      idx = (i + items.length) % items.length;
+      const item = items[idx];
+      const key = item.dataset.caption;
+      img.src = item.dataset.full;
+      cap.setAttribute("data-i18n", key);
+      img.setAttribute("data-i18n-alt", key);
+      cap.textContent = t(key);
+      img.alt = t(key);
+    }
+
+    document.querySelectorAll("[data-lightbox]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        items = Array.from(document.querySelectorAll('[data-lightbox="' + btn.dataset.lightbox + '"]'));
+        opener = btn;
+        const multi = items.length > 1;
+        prev.hidden = !multi;
+        next.hidden = !multi;
+        show(items.indexOf(btn));
+        dlg.showModal();
+      });
+    });
+
+    prev.addEventListener("click", () => show(idx - 1));
+    next.addEventListener("click", () => show(idx + 1));
+    dlg.querySelector(".lightbox-close").addEventListener("click", () => dlg.close());
+
+    dlg.addEventListener("keydown", (e) => {
+      if (items.length < 2) return;
+      if (e.key === "ArrowLeft") { e.preventDefault(); show(idx - 1); }
+      if (e.key === "ArrowRight") { e.preventDefault(); show(idx + 1); }
+    });
+
+    // Click on the dark area around the photo closes
+    dlg.addEventListener("click", (e) => {
+      if (e.target === dlg || e.target.classList.contains("lightbox-inner")) dlg.close();
+    });
+
+    dlg.addEventListener("close", () => {
+      if (opener) opener.focus();
+    });
+  }
+
   // ── Init ─────────────────────────────────────────────────────────────────────
 
   function init() {
@@ -205,6 +269,7 @@
     initHeaderShadow();
     initScrollAnimations();
     initLogoFallback();
+    initLightbox();
   }
 
   if (document.readyState === "loading") {
