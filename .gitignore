@@ -1,1 +1,7 @@
 .claude/
+
+# iPhone originals: never commit
+*.MOV
+*.mov
+*.HEIC
+*.heic

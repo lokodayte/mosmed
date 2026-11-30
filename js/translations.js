@@ -20,6 +20,11 @@ const translations = {
     ru: "Контакты",
     am: "Կապ",
   },
+  nav_news: {
+    en: "News",
+    ru: "Новости",
+    am: "Նորություններ",
+  },
 
   // ── Hero ─────────────────────────────────────────────────────────────────────
   hero_slogan: {
@@ -338,6 +343,188 @@ const translations = {
     en: "We welcome enquiries from international medical technology manufacturers and suppliers. Please reach out — we respond promptly.",
     ru: "Мы приветствуем запросы от международных производителей и поставщиков медицинских технологий. Пожалуйста, свяжитесь с нами — мы отвечаем оперативно.",
     am: "Մենք ողջունում ենք հարցումները միջազգային բժշկական տեխնոլոգիաների արտադրողներից և մատակարարներից: Կապվեք մեզ հետ. մենք արագ ենք արձագանքում:",
+  },
+
+  // ── News: Wuhan → Yerevan telesurgery (21 Nov 2026) ──────────────────────────
+  news_label: {
+    en: "Milestone",
+    ru: "Важное событие",
+    am: "Կարևոր իրադարձություն",
+  },
+  news_heading: {
+    en: "Live Intercontinental Telesurgery: Wuhan → Yerevan",
+    ru: "Межконтинентальная телехирургия в прямом эфире: Ухань → Ереван",
+    am: "Միջմայրցամաքային տելևիրաբուժություն ուղիղ եթերում. Ուհան → Երևան",
+  },
+  news_date: {
+    en: "21 November 2026 · CUA 2026, Wuhan",
+    ru: "21 ноября 2026 · CUA 2026, Ухань",
+    am: "2026 թ. նոյեմբերի 21 · CUA 2026, Ուհան",
+  },
+  news_p1: {
+    en: "On 21 November 2026, Professor Mkrtich (Mikhail) Mosoian, head of the Center for Robotic Surgery at the Almazov National Medical Research Centre in St. Petersburg, operated on a patient at Astghik Medical Center in Yerevan from a robotic console in Wuhan, China — more than 6,000 km away. The operation was part of the first live intercontinental telesurgery session in the history of the Chinese Urological Association's annual congress (CUA 2026), where four remote operations were performed on patients in China, Armenia, Spain and Greece.",
+    ru: "21 ноября 2026 года профессор Мкртич (Михаил) Мосоян, руководитель Центра роботической хирургии Национального медицинского исследовательского центра им. Алмазова в Санкт-Петербурге, прооперировал пациента медицинского центра «Астхик» в Ереване, находясь за роботической консолью в Ухане (Китай) — на расстоянии более 6 000 км. Операция стала частью первой в истории ежегодного конгресса Китайской урологической ассоциации (CUA 2026) сессии межконтинентальной телехирургии в прямом эфире, в ходе которой были выполнены четыре дистанционные операции пациентам в Китае, Армении, Испании и Греции.",
+    am: "2026 թ. նոյեմբերի 21-ին Սանկտ Պետերբուրգի Ալմազովի Ազգային բժշկական հետազոտական կենտրոնի ռոբոտային վիրաբուժության կենտրոնի ղեկավար, պրոֆեսոր Մկրտիչ (Միխայիլ) Մոսոյանը Չինաստանի Ուհան քաղաքում գտնվող ռոբոտային կոնսոլից վիրահատեց Երևանի «Աստղիկ» բժշկական կենտրոնի հիվանդին՝ ավելի քան 6000 կմ հեռավորությունից: Վիրահատությունը Չինաստանի ուռոլոգիական ասոցիացիայի ամենամյա համագումարի (CUA 2026) պատմության մեջ ուղիղ եթերով առաջին միջմայրցամաքային տելևիրաբուժական նիստի մաս էր, որի ընթացքում կատարվեց չորս հեռավար վիրահատություն Չինաստանում, Հայաստանում, Իսպանիայում և Հունաստանում գտնվող հիվանդների վրա:",
+  },
+  news_p2: {
+    en: "Professor Mosoian performed a robot-assisted nerve-sparing radical prostatectomy for prostate cancer. The case was technically demanding — a large prostate, a narrow pelvis and serious cardiovascular comorbidity — and took 2 hours 20 minutes. The operation was completed successfully, and the patient is doing well.",
+    ru: "Профессор Мосоян выполнил роботассистированную нервосберегающую радикальную простатэктомию по поводу рака предстательной железы. Случай был технически сложным — большой объём простаты, узкий таз и серьёзная сопутствующая сердечно-сосудистая патология, — и операция длилась 2 часа 20 минут. Операция завершилась успешно, пациент чувствует себя хорошо.",
+    am: "Պրոֆեսոր Մոսոյանը կատարեց ռոբոտի օժանդակությամբ նյարդախնայող արմատական պրոստատէկտոմիա՝ շագանակագեղձի քաղցկեղի կապակցությամբ: Դեպքը տեխնիկապես բարդ էր՝ մեծ չափերի շագանակագեղձ, նեղ կոնք և սրտանոթային լուրջ ուղեկցող հիվանդություններ, և վիրահատությունը տևեց 2 ժամ 20 րոպե: Վիրահատությունը հաջողությամբ ավարտվեց, և հիվանդն իրեն լավ է զգում:",
+  },
+  news_p3: {
+    en: "In Yerevan, the Astghik team led by Armen Avoyan, head of the urology department, spent about two weeks preparing with Chinese specialists to make the connection reliable, and stood ready to continue on site if it dropped. The link held throughout, with no technical failures. The operation was broadcast live to the congress.",
+    ru: "В Ереване команда МЦ «Астхик» во главе с заведующим урологическим отделением Арменом Авояном около двух недель готовилась вместе с китайскими специалистами, чтобы обеспечить надёжность связи, и была готова продолжить операцию на месте в случае её обрыва. Связь сохранялась на протяжении всей операции, без технических сбоев. Операция транслировалась в прямом эфире на конгресс.",
+    am: "Երևանում «Աստղիկ» ԲԿ-ի թիմը՝ ուռոլոգիական բաժանմունքի ղեկավար Արմեն Ավոյանի գլխավորությամբ, մոտ երկու շաբաթ չինացի մասնագետների հետ նախապատրաստվում էր՝ կապի հուսալիությունն ապահովելու համար, և պատրաստ էր տեղում շարունակել վիրահատությունը, եթե կապն ընդհատվեր: Կապը պահպանվեց ամբողջ ընթացքում՝ առանց տեխնիկական խափանումների: Վիրահատությունն ուղիղ եթերով հեռարձակվում էր համագումարին:",
+  },
+  news_fact1_value: {
+    en: "6,000+ km",
+    ru: "6 000+ км",
+    am: "6000+ կմ",
+  },
+  news_fact1_label: {
+    en: "Wuhan to Yerevan",
+    ru: "От Уханя до Еревана",
+    am: "Ուհանից Երևան",
+  },
+  news_fact2_value: {
+    en: "2 h 20 min",
+    ru: "2 ч 20 мин",
+    am: "2 ժ 20 ր",
+  },
+  news_fact2_label: {
+    en: "Operating time",
+    ru: "Длительность операции",
+    am: "Վիրահատության տևողությունը",
+  },
+  news_fact3_value: {
+    en: "Nerve-sparing radical prostatectomy",
+    ru: "Нервосберегающая радикальная простатэктомия",
+    am: "Նյարդախնայող արմատական պրոստատէկտոմիա",
+  },
+  news_fact3_label: {
+    en: "Procedure",
+    ru: "Операция",
+    am: "Վիրահատություն",
+  },
+  news_fact4_value: {
+    en: "Astghik Medical Center, Yerevan",
+    ru: "МЦ «Астхик», Ереван",
+    am: "«Աստղիկ» ԲԿ, Երևան",
+  },
+  news_fact4_label: {
+    en: "Patient's hospital",
+    ru: "Клиника пациента",
+    am: "Հիվանդի կլինիկան",
+  },
+  news_cap_console: {
+    en: "Prof. Mkrtich Mosoian at the robotic console in Wuhan, operating on a patient in Yerevan",
+    ru: "Профессор Мкртич Мосоян за роботической консолью в Ухане оперирует пациента в Ереване",
+    am: "Պրոֆեսոր Մկրտիչ Մոսոյանը Ուհանում՝ ռոբոտային կոնսոլի մոտ, վիրահատում է Երևանում գտնվող հիվանդին",
+  },
+  news_cap_stage: {
+    en: "The live intercontinental telesurgery stage at CUA 2026, Wuhan",
+    ru: "Площадка межконтинентальной телехирургии в прямом эфире на CUA 2026, Ухань",
+    am: "Ուղիղ եթերով միջմայրցամաքային տելևիրաբուժության հարթակը CUA 2026-ում, Ուհան",
+  },
+  news_cap_route: {
+    en: "Wuhan to Yerevan: one of four remote operations in the session",
+    ru: "Ухань — Ереван: одна из четырёх дистанционных операций сессии",
+    am: "Ուհան — Երևան. նիստի չորս հեռավար վիրահատություններից մեկը",
+  },
+  news_cap_hall: {
+    en: "Congress delegates watching the operation live",
+    ru: "Делегаты конгресса наблюдают за операцией в прямом эфире",
+    am: "Համագումարի պատվիրակները ուղիղ եթերում հետևում են վիրահատությանը",
+  },
+  news_cap_live: {
+    en: "The live surgical view at the console in Wuhan",
+    ru: "Изображение операционного поля в реальном времени у консоли в Ухане",
+    am: "Վիրահատական դաշտի ուղիղ պատկերը Ուհանի կոնսոլի մոտ",
+  },
+  news_cap_programme: {
+    en: "Congress programme, 21 November: \"Remote Surgery: Wuhan Venue–Armenia\"",
+    ru: "Программа конгресса, 21 ноября: «Remote Surgery: Wuhan Venue–Armenia»",
+    am: "Համագումարի ծրագիրը, նոյեմբերի 21. «Remote Surgery: Wuhan Venue–Armenia»",
+  },
+  news_video_title: {
+    en: "Highlights from Wuhan",
+    ru: "Кадры из Уханя",
+    am: "Կադրեր Ուհանից",
+  },
+  news_video_download: {
+    en: "Download the video (MP4)",
+    ru: "Скачать видео (MP4)",
+    am: "Ներբեռնել տեսանյութը (MP4)",
+  },
+  news_photos_title: {
+    en: "Photos",
+    ru: "Фотографии",
+    am: "Լուսանկարներ",
+  },
+  news_read_more: {
+    en: "Read the full story →",
+    ru: "Читать полностью →",
+    am: "Կարդալ ամբողջությամբ →",
+  },
+  news_back: {
+    en: "← Back to home",
+    ru: "← На главную",
+    am: "← Գլխավոր էջ",
+  },
+  news_press_heading: {
+    en: "In the press",
+    ru: "В прессе",
+    am: "Մամուլում",
+  },
+  lightbox_close: {
+    en: "Close",
+    ru: "Закрыть",
+    am: "Փակել",
+  },
+  lightbox_prev: {
+    en: "Previous photo",
+    ru: "Предыдущее фото",
+    am: "Նախորդ լուսանկարը",
+  },
+  lightbox_next: {
+    en: "Next photo",
+    ru: "Следующее фото",
+    am: "Հաջորդ լուսանկարը",
+  },
+  press_read_article: {
+    en: "Read article",
+    ru: "Читать статью",
+    am: "Կարդալ հոդվածը",
+  },
+  press_wuhan1_source: {
+    en: "Aravot.am · in Armenian",
+    ru: "Aravot.am · на армянском",
+    am: "Aravot.am · հայերեն",
+  },
+  press_wuhan1_title: {
+    en: "6,000 km between surgeon and patient: Prof. Mosoian operates on a patient in Yerevan from Wuhan",
+    ru: "6 000 км между хирургом и пациентом: профессор Мосоян из Уханя прооперировал пациента в Ереване",
+    am: "Վիրաբույժի և հիվանդի միջև՝ 6000 կմ. պրոֆեսոր Մոսոյանը Ուհանից վիրահատել է Երևանում գտնվող հիվանդին",
+  },
+  press_wuhan2_source: {
+    en: "Fontanka.ru · in Russian",
+    ru: "Фонтанка.ру · на русском",
+    am: "Fontanka.ru · ռուսերեն",
+  },
+  press_wuhan2_title: {
+    en: "Operation without borders: a St. Petersburg surgeon operates on a patient 6,000 km away",
+    ru: "Операция без границ: петербургский хирург прооперировал пациента за 6 000 км",
+    am: "Վիրահատություն առանց սահմանների. պետերբուրգցի վիրաբույժը վիրահատել է 6000 կմ հեռավորության վրա գտնվող հիվանդին",
+  },
+  press_wuhan3_source: {
+    en: "TV St. Petersburg · in Russian",
+    ru: "Телеканал «Санкт-Петербург» · на русском",
+    am: "«Սանկտ Պետերբուրգ» հեռուստաալիք · ռուսերեն",
+  },
+  press_wuhan3_title: {
+    en: "From China, a St. Petersburg surgeon removes a tumour from a patient in Yerevan",
+    ru: "Находясь в Китае, петербургский хирург удалил опухоль пациенту в Ереване",
+    am: "Չինաստանում գտնվելով՝ պետերբուրգցի վիրաբույժը հեռացրել է Երևանում գտնվող հիվանդի ուռուցքը",
   },
 
   // ── Footer ───────────────────────────────────────────────────────────────────
