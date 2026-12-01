@@ -44,7 +44,7 @@ const translations = {
   },
   hero_body: {
     en: "MOSMED is the premier strategic partner and distributor for world-class robotic technologies in medicine. We deliver end-to-end clinical integration with world-class surgical training and proctoring.",
-    ru: "MOSMED — ведущий стратегический партнёр и дистрибьютор передовых роботических технологий в медицине. Мы обеспечиваем полный цикл клинической интеграции с хирургическим обучением и прокторингом мирового уровня.",
+    ru: "MOSMED является ведущим стратегическим партнёром и дистрибьютором передовых роботических технологий в медицине. Мы обеспечиваем полный цикл клинической интеграции с хирургическим обучением и прокторингом мирового уровня.",
     am: "MOSMED-ը բժշկության մեջ համաշխարհային մակարդակի ռոբոտային տեխնոլոգիաների առաջատար ռազմավարական գործընկերն ու բաշխողն է: Մենք ապահովում ենք կլինիկական ինտեգրման ամբողջական ցիկլ՝ վիրաբուժական ուսուցմամբ և պրոկտորինգով:",
   },
   hero_cta: {
@@ -61,7 +61,7 @@ const translations = {
   },
   about_p1: {
     en: "Founded by the Mosoian family in 2025, MOSMED is a Yerevan-based global medical technology integrator specializing in medical robotics.",
-    ru: "Основанная семьёй Мосоян в 2025 году, MOSMED — это ереванская компания, специализирующаяся на интеграции передовых медицинских технологий, в частности медицинской робототехники.",
+    ru: "Компания MOSMED, основанная семьёй Мосоян в 2025 году, работает в Ереване и специализируется на интеграции передовых медицинских технологий, в частности медицинской робототехники.",
     am: "Հիմնված Մոսոյան ընտանիքի կողմից 2025 թ.-ին՝ MOSMED-ը Երևանում գտնվող գլոբալ բժշկական տեխնոլոգիաների ինտեգրատոր է, որը մասնագիտանում է բժշկական ռոբոտաշինությամբ:",
   },
   about_p2: {
@@ -96,8 +96,8 @@ const translations = {
   },
 
   about_p3: {
-    en: "Armenia's healthcare sector is growing steadily, driven by government investment in hospital modernisation and a medical community that is increasingly aware of what world-class technology can deliver. MOSMED is positioned at the centre of that growth — the reliable, professional conduit that gives global innovators confident access to this market.",
-    ru: "Сектор здравоохранения Армении стабильно растёт благодаря государственным инвестициям в модернизацию больниц и медицинскому сообществу, всё более осознающему возможности передовых технологий. MOSMED занимает центральное место в этом росте — надёжный, профессиональный проводник, открывающий глобальным инноваторам уверенный доступ к этому рынку.",
+    en: "Armenia's healthcare sector is growing steadily, driven by government investment in hospital modernisation and a medical community that is increasingly aware of what world-class technology can deliver. MOSMED is positioned at the centre of that growth as the reliable, professional conduit that gives global innovators confident access to this market.",
+    ru: "Сектор здравоохранения Армении стабильно растёт благодаря государственным инвестициям в модернизацию больниц и медицинскому сообществу, всё более осознающему возможности передовых технологий. MOSMED занимает центральное место в этом росте как надёжный, профессиональный проводник, открывающий глобальным инноваторам уверенный доступ к этому рынку.",
     am: "Հայաստանի առողջապահական ոլորտը կայուն աճ է ապրում՝ պայմանավորված կառավարության ներդրումներով հիվանդանոցների արդիականացման ոլորտում: MOSMED-ը գտնվում է այդ աճի կենտրոնում՝ հուսալի, մասնագիտական կամուրջ, որն ապահովում է համաշխարհային նորարարների վստահ մուտքը այս շուկա:",
   },
 
@@ -114,7 +114,7 @@ const translations = {
   },
   expertise_card1_body: {
     en: "Trusted partners in deploying state-of-the-art multi-port robotic systems into top-tier national and private hospitals. We handle everything from regulatory compliance to logistics and installation.",
-    ru: "Надёжные партнёры по внедрению современных многопортовых роботических систем в ведущие государственные и частные больницы. Мы берём на себя всё — от соответствия нормативным требованиям до логистики и монтажа.",
+    ru: "Надёжные партнёры по внедрению современных многопортовых роботических систем в ведущие государственные и частные больницы. Мы берём на себя всё: от соответствия нормативным требованиям до логистики и монтажа.",
     am: "Հուսալի գործընկերներ ժամանակակից բազմաբևեռ ռոբոտային համակարգերի ներդրման գործում առաջատար պետական և մասնավոր հիվանդանոցներում:",
   },
   expertise_card2_heading: {
@@ -156,7 +156,7 @@ const translations = {
   },
   founder_p1: {
     en: "Dr. Mikhail (Mkrtich) Mosoyan is a distinguished Russian urologist, practising robotic surgeon, and Doctor of Medical Sciences. He serves as Head of the Center for Robotic Surgery and Head of the Department of Urology at the Almazov National Medical Research Center, and as Professor of Urology at Pavlov First Saint Petersburg State Medical University. Recognised as the official da Vinci expert in Russia, he is widely regarded as one of the pioneers and founders of the Russian school of robotic surgery.",
-    ru: "Михаил (Мкртич) Мосоян — выдающийся российский уролог, практикующий роботический хирург и доктор медицинских наук. Он возглавляет Центр роботической хирургии и кафедру урологии Национального медицинского исследовательского центра им. Алмазова, а также является профессором урологии в Первом Санкт-Петербургском государственном медицинском университете им. Павлова. Являясь официальным экспертом da Vinci в России, он широко признан одним из пионеров и основоположников российской школы роботической хирургии.",
+    ru: "Михаил (Мкртич) Мосоян является выдающимся российским урологом, практикующим роботическим хирургом и доктором медицинских наук. Он возглавляет Центр роботической хирургии и кафедру урологии Национального медицинского исследовательского центра им. Алмазова, а также является профессором урологии в Первом Санкт-Петербургском государственном медицинском университете им. Павлова. Являясь официальным экспертом da Vinci в России, он широко признан одним из пионеров и основоположников российской школы роботической хирургии.",
     am: "Դր. Միխայիլ (Մկրտիչ) Մոսոյանը աչքաբերող ռուս ուռոլոգ է, գործող ռոբոտային վիրաբույժ և բժշկական գիտությունների դոկտոր: Նա ղեկավարում է Ռոբոտային վիրաբուժության կենտրոնը և Ուռոլոգիայի բաժանմունքը Ալմազովի Ազգային բժշկական հետազոտական կենտրոնում, ինչպես նաև ծառայում է որպես ուռոլոգիայի պրոֆեսոր Պավլովի անվան Սանկտ Պետերբուրգի բժշկական համալսարանում: Ռուսաստանում da Vinci-ի պաշտոնական փորձագետ ճանաչված՝ նա լայնորեն դիտվում է որպես ռուսական ռոբոտային վիրաբուժության դպրոցի առաջամարտիկներից մեկը:",
   },
   founder_p2: {
@@ -166,7 +166,7 @@ const translations = {
   },
   founder_quote: {
     en: "\"The painting on my operating-room wall was a daily reminder that excellence is a direction, not a destination. That conviction is the foundation of everything MOSMED does.\"",
-    ru: "«Картина на стене моей операционной ежедневно напоминала мне, что совершенство — это направление, а не пункт назначения. Это убеждение лежит в основе всего, что делает MOSMED».",
+    ru: "«Картина на стене моей операционной ежедневно напоминала мне, что совершенство есть направление, а не пункт назначения. Это убеждение лежит в основе всего, что делает MOSMED».",
     am: "«Իմ վիրահատարանի պատին կախված նկարը ամեն օր հիշեցնում էր ինձ, որ կատարելությունը ուղղություն է, ոչ թե նպատակ: Այդ համոզմունքը MOSMED-ի բոլոր գործողությունների հիմքն է»:",
   },
 
@@ -192,8 +192,8 @@ const translations = {
     am: "Հաստատված հիվանդանոցային ցանց",
   },
   why_card2_body: {
-    en: "Trusted relationships with leading hospitals and clinics across Armenia — your products reach the right decision-makers immediately.",
-    ru: "Проверенные отношения с ведущими больницами и клиниками по всей Армении — ваши продукты сразу попадают к нужным лицам, принимающим решения.",
+    en: "Trusted relationships with leading hospitals and clinics across Armenia, so your products reach the right decision-makers immediately.",
+    ru: "Проверенные отношения с ведущими больницами и клиниками по всей Армении: ваши продукты сразу попадают к нужным лицам, принимающим решения.",
     am: "Հաստատված կապեր Հայաստանի առաջատար հիվանդանոցների և կլինիկաների հետ. ձեր արտադրանքն անմիջապես հասնում է ճիշտ որոշումներ կայացնողներին:",
   },
   why_card3_heading: {
@@ -202,7 +202,7 @@ const translations = {
     am: "Կենտրոնացում առաջատար և ռոբոտային տեխնոլոգիաների վրա",
   },
   why_card3_body: {
-    en: "We specialise exclusively in high-value, innovative medical technology — not commodity equipment. Your brand is positioned at the top of the market.",
+    en: "We specialise exclusively in high-value, innovative medical technology, not commodity equipment. Your brand is positioned at the top of the market.",
     ru: "Мы специализируемся исключительно на высокотехнологичном инновационном медицинском оборудовании, а не на массовом. Ваш бренд позиционируется в топ-сегменте рынка.",
     am: "Մենք մասնագիտանում ենք բացառապես բարձրարժեք, նորարարական բժշկական տեխնոլոգիաներում: Ձեր ապրանքանիշը տեղավորվում է շուկայի բարձր հատվածում:",
   },
@@ -320,9 +320,9 @@ const translations = {
     am: "Med.News.am",
   },
   press_article3_title: {
-    en: "MOSMED on Facebook — Surgical Robot in Action",
-    ru: "MOSMED в Facebook — хирургический робот в действии",
-    am: "MOSMED Facebook-ում — վիրաբուժական ռոբոտը գործողության մեջ",
+    en: "MOSMED on Facebook: Surgical Robot in Action",
+    ru: "MOSMED в Facebook: хирургический робот в действии",
+    am: "MOSMED-ը Facebook-ում. վիրաբուժական ռոբոտը գործողության մեջ",
   },
   press_article3_source: {
     en: "Facebook",
@@ -340,8 +340,8 @@ const translations = {
     am: "University of Chicago Booth",
   },
   contact_intro: {
-    en: "We welcome enquiries from international medical technology manufacturers and suppliers. Please reach out — we respond promptly.",
-    ru: "Мы приветствуем запросы от международных производителей и поставщиков медицинских технологий. Пожалуйста, свяжитесь с нами — мы отвечаем оперативно.",
+    en: "We welcome enquiries from international medical technology manufacturers and suppliers. Please reach out. We respond promptly.",
+    ru: "Мы приветствуем запросы от международных производителей и поставщиков медицинских технологий. Пожалуйста, свяжитесь с нами, и мы оперативно ответим.",
     am: "Մենք ողջունում ենք հարցումները միջազգային բժշկական տեխնոլոգիաների արտադրողներից և մատակարարներից: Կապվեք մեզ հետ. մենք արագ ենք արձագանքում:",
   },
 
@@ -362,13 +362,13 @@ const translations = {
     am: "2026 թ. նոյեմբերի 21 · CUA 2026, Ուհան",
   },
   news_p1: {
-    en: "On 21 November 2026, Professor Mkrtich (Mikhail) Mosoian, head of the Center for Robotic Surgery at the Almazov National Medical Research Centre in St. Petersburg, operated on a patient at Astghik Medical Center in Yerevan from a robotic console in Wuhan, China — more than 6,000 km away. The operation was part of the first live intercontinental telesurgery session in the history of the Chinese Urological Association's annual congress (CUA 2026), where four remote operations were performed on patients in China, Armenia, Spain and Greece.",
-    ru: "21 ноября 2026 года профессор Мкртич (Михаил) Мосоян, руководитель Центра роботической хирургии Национального медицинского исследовательского центра им. Алмазова в Санкт-Петербурге, прооперировал пациента медицинского центра «Астхик» в Ереване, находясь за роботической консолью в Ухане (Китай) — на расстоянии более 6 000 км. Операция стала частью первой в истории ежегодного конгресса Китайской урологической ассоциации (CUA 2026) сессии межконтинентальной телехирургии в прямом эфире, в ходе которой были выполнены четыре дистанционные операции пациентам в Китае, Армении, Испании и Греции.",
+    en: "On 21 November 2026, Professor Mkrtich (Mikhail) Mosoian, head of the Center for Robotic Surgery at the Almazov National Medical Research Centre in St. Petersburg, operated on a patient at Astghik Medical Center in Yerevan from a robotic console in Wuhan, China, more than 6,000 km away. The operation was part of the first live intercontinental telesurgery session in the history of the Chinese Urological Association's annual congress (CUA 2026), where four remote operations were performed on patients in China, Armenia, Spain and Greece.",
+    ru: "21 ноября 2026 года профессор Мкртич (Михаил) Мосоян, руководитель Центра роботической хирургии Национального медицинского исследовательского центра им. Алмазова в Санкт-Петербурге, прооперировал пациента медицинского центра «Астхик» в Ереване, находясь за роботической консолью в Ухане (Китай), на расстоянии более 6 000 км. Операция стала частью первой в истории ежегодного конгресса Китайской урологической ассоциации (CUA 2026) сессии межконтинентальной телехирургии в прямом эфире, в ходе которой были выполнены четыре дистанционные операции пациентам в Китае, Армении, Испании и Греции.",
     am: "2026 թ. նոյեմբերի 21-ին Սանկտ Պետերբուրգի Ալմազովի Ազգային բժշկական հետազոտական կենտրոնի ռոբոտային վիրաբուժության կենտրոնի ղեկավար, պրոֆեսոր Մկրտիչ (Միխայիլ) Մոսոյանը Չինաստանի Ուհան քաղաքում գտնվող ռոբոտային կոնսոլից վիրահատեց Երևանի «Աստղիկ» բժշկական կենտրոնի հիվանդին՝ ավելի քան 6000 կմ հեռավորությունից: Վիրահատությունը Չինաստանի ուռոլոգիական ասոցիացիայի ամենամյա համագումարի (CUA 2026) պատմության մեջ ուղիղ եթերով առաջին միջմայրցամաքային տելևիրաբուժական նիստի մաս էր, որի ընթացքում կատարվեց չորս հեռավար վիրահատություն Չինաստանում, Հայաստանում, Իսպանիայում և Հունաստանում գտնվող հիվանդների վրա:",
   },
   news_p2: {
-    en: "Professor Mosoian performed a robot-assisted nerve-sparing radical prostatectomy for prostate cancer. The case was technically demanding — a large prostate, a narrow pelvis and serious cardiovascular comorbidity — and took 2 hours 20 minutes. The operation was completed successfully, and the patient is doing well.",
-    ru: "Профессор Мосоян выполнил роботассистированную нервосберегающую радикальную простатэктомию по поводу рака предстательной железы. Случай был технически сложным — большой объём простаты, узкий таз и серьёзная сопутствующая сердечно-сосудистая патология, — и операция длилась 2 часа 20 минут. Операция завершилась успешно, пациент чувствует себя хорошо.",
+    en: "Professor Mosoian performed a robot-assisted nerve-sparing radical prostatectomy for prostate cancer. The case was technically demanding, with a large prostate, a narrow pelvis and serious cardiovascular comorbidity, and took 2 hours 20 minutes. The operation was completed successfully, and the patient is doing well.",
+    ru: "Профессор Мосоян выполнил роботассистированную нервосберегающую радикальную простатэктомию по поводу рака предстательной железы. Случай был технически сложным: большой объём простаты, узкий таз и серьёзная сопутствующая сердечно-сосудистая патология. Операция длилась 2 часа 20 минут, завершилась успешно, и пациент чувствует себя хорошо.",
     am: "Պրոֆեսոր Մոսոյանը կատարեց ռոբոտի օժանդակությամբ նյարդախնայող արմատական պրոստատէկտոմիա՝ շագանակագեղձի քաղցկեղի կապակցությամբ: Դեպքը տեխնիկապես բարդ էր՝ մեծ չափերի շագանակագեղձ, նեղ կոնք և սրտանոթային լուրջ ուղեկցող հիվանդություններ, և վիրահատությունը տևեց 2 ժամ 20 րոպե: Վիրահատությունը հաջողությամբ ավարտվեց, և հիվանդն իրեն լավ է զգում:",
   },
   news_p3: {
@@ -428,8 +428,8 @@ const translations = {
   },
   news_cap_route: {
     en: "Wuhan to Yerevan: one of four remote operations in the session",
-    ru: "Ухань — Ереван: одна из четырёх дистанционных операций сессии",
-    am: "Ուհան — Երևան. նիստի չորս հեռավար վիրահատություններից մեկը",
+    ru: "Из Уханя в Ереван: одна из четырёх дистанционных операций сессии",
+    am: "Ուհանից Երևան. նիստի չորս հեռավար վիրահատություններից մեկը",
   },
   news_cap_hall: {
     en: "Congress delegates watching the operation live",
@@ -442,9 +442,9 @@ const translations = {
     am: "Վիրահատական դաշտի ուղիղ պատկերը Ուհանի կոնսոլի մոտ",
   },
   news_cap_programme: {
-    en: "Congress programme, 21 November: \"Remote Surgery: Wuhan Venue–Armenia\"",
-    ru: "Программа конгресса, 21 ноября: «Remote Surgery: Wuhan Venue–Armenia»",
-    am: "Համագումարի ծրագիրը, նոյեմբերի 21. «Remote Surgery: Wuhan Venue–Armenia»",
+    en: "CUA 2026 congress programme, 21 November, 13:00-14:00: \"Remote Surgery: Wuhan Venue-Armenia\"",
+    ru: "Программа конгресса CUA 2026, 21 ноября, 13:00-14:00: «Remote Surgery: Wuhan Venue-Armenia»",
+    am: "CUA 2026 համագումարի ծրագիրը, նոյեմբերի 21, 13:00-14:00. «Remote Surgery: Wuhan Venue-Armenia»",
   },
   news_video_title: {
     en: "Highlights from Wuhan",
@@ -497,34 +497,34 @@ const translations = {
     am: "Կարդալ հոդվածը",
   },
   press_wuhan1_source: {
-    en: "Aravot.am · in Armenian",
-    ru: "Aravot.am · на армянском",
-    am: "Aravot.am · հայերեն",
+    en: "Aravot.am · 27 Nov 2026 · in Armenian",
+    ru: "Aravot.am · 27 ноября 2026 · на армянском",
+    am: "Aravot.am · 2026 թ. նոյեմբերի 27 · հայերեն",
   },
   press_wuhan1_title: {
-    en: "6,000 km between surgeon and patient: Prof. Mosoian operates on a patient in Yerevan from Wuhan",
-    ru: "6 000 км между хирургом и пациентом: профессор Мосоян из Уханя прооперировал пациента в Ереване",
-    am: "Վիրաբույժի և հիվանդի միջև՝ 6000 կմ. պրոֆեսոր Մոսոյանը Ուհանից վիրահատել է Երևանում գտնվող հիվանդին",
+    en: "6,000 km between surgeon and patient",
+    ru: "6000 км между хирургом и пациентом",
+    am: "Վիրաբույժի և հիվանդի միջև՝ 6000 կմ հեռավորություն",
   },
   press_wuhan2_source: {
-    en: "Fontanka.ru · in Russian",
-    ru: "Фонтанка.ру · на русском",
-    am: "Fontanka.ru · ռուսերեն",
+    en: "Fontanka.ru · 26 Nov 2026 · in Russian",
+    ru: "Фонтанка.ру · 26 ноября 2026 · на русском",
+    am: "Fontanka.ru · 2026 թ. նոյեմբերի 26 · ռուսերեն",
   },
   press_wuhan2_title: {
-    en: "Operation without borders: a St. Petersburg surgeon operates on a patient 6,000 km away",
-    ru: "Операция без границ: петербургский хирург прооперировал пациента за 6 000 км",
-    am: "Վիրահատություն առանց սահմանների. պետերբուրգցի վիրաբույժը վիրահատել է 6000 կմ հեռավորության վրա գտնվող հիվանդին",
+    en: "Operation without borders. A St. Petersburg surgeon operated on a patient from a distance of 6,000 kilometres",
+    ru: "Операция без границ. Петербургский хирург прооперировал пациента с расстояния в 6 тысяч километров",
+    am: "Վիրահատություն առանց սահմանների. պետերբուրգցի վիրաբույժը վիրահատել է հիվանդին 6 հազար կիլոմետր հեռավորությունից",
   },
   press_wuhan3_source: {
-    en: "TV St. Petersburg · in Russian",
-    ru: "Телеканал «Санкт-Петербург» · на русском",
-    am: "«Սանկտ Պետերբուրգ» հեռուստաալիք · ռուսերեն",
+    en: "St. Petersburg TV channel · 26 Nov 2026 · in Russian",
+    ru: "Телеканал Санкт-Петербург · 26 ноября 2026 · на русском",
+    am: "«Սանկտ Պետերբուրգ» հեռուստաալիք · 2026 թ. նոյեմբերի 26 · ռուսերեն",
   },
   press_wuhan3_title: {
-    en: "From China, a St. Petersburg surgeon removes a tumour from a patient in Yerevan",
-    ru: "Находясь в Китае, петербургский хирург удалил опухоль пациенту в Ереване",
-    am: "Չինաստանում գտնվելով՝ պետերբուրգցի վիրաբույժը հեռացրել է Երևանում գտնվող հիվանդի ուռուցքը",
+    en: "An operation thousands of kilometres away",
+    ru: "Операция на расстоянии тысяч километров",
+    am: "Վիրահատություն հազարավոր կիլոմետրերի հեռավորությունից",
   },
 
   // ── Footer ───────────────────────────────────────────────────────────────────
